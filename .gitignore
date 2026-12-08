@@ -57,12 +57,23 @@ compile_commands.json
 *.bak
 *.swp
 
-# vcpkg
 vcpkg_installed/
 
-# debug information files
 *.dwo
 
-# test output & cache
 Testing/
 .cache/
+
+.idea/
+*.iml
+
+.ninja_deps
+.ninja_log
+build.ninja
+
+Thumbs.db
+Desktop.ini
+
+conaninfo.txt
+conanbuildinfo.*
+graph_info.*
